@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T21:33:23.679Z",
+  "updatedAt": "2026-11-28T15:33:22.987Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -530,6 +530,10 @@
           "552B",
           "2200D",
           "1374E1"
+        ],
+        "2026-11-28": [
+          "2063C",
+          "2041M"
         ]
       },
       "lateSolves": {
@@ -540,22 +544,22 @@
           "2180D"
         ]
       },
-      "totalSolved": 62,
-      "currentStreak": 10,
-      "longestStreak": 10,
-      "solvedToday": 0,
+      "totalSolved": 64,
+      "currentStreak": 11,
+      "longestStreak": 11,
+      "solvedToday": 2,
       "solvedBySlot": [
         11,
         12,
         10,
         10,
-        10,
-        9
+        11,
+        10
       ],
-      "lastSolvedDate": "2026-11-27",
-      "points": 83900,
-      "lastCompletedAt": "2026-11-27T08:09:44.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-11-28",
+      "points": 87500,
+      "lastCompletedAt": "2026-11-28T15:14:25.000Z",
+      "todayCompletedAt": "2026-11-28T15:14:25.000Z"
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1749,25 +1753,28 @@
         "2026-11-19": [
           "975A",
           "478A"
+        ],
+        "2026-11-28": [
+          "2043A"
         ]
       },
       "lateSolves": {},
-      "totalSolved": 5,
-      "currentStreak": 0,
+      "totalSolved": 6,
+      "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 0,
+      "solvedToday": 1,
       "solvedBySlot": [
-        3,
+        4,
         2,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-11-19",
-      "points": 4600,
-      "lastCompletedAt": "2026-11-19T13:10:09.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-11-28",
+      "points": 5400,
+      "lastCompletedAt": "2026-11-28T14:37:15.000Z",
+      "todayCompletedAt": "2026-11-28T14:37:15.000Z"
     },
     "rahulsoundatti": {
       "name": "Rahul Soundatti",
@@ -1898,25 +1905,29 @@
         ],
         "2026-11-26": [
           "1030B"
+        ],
+        "2026-11-28": [
+          "2043A",
+          "630C"
         ]
       },
       "lateSolves": {},
-      "totalSolved": 6,
-      "currentStreak": 0,
+      "totalSolved": 8,
+      "currentStreak": 1,
       "longestStreak": 2,
-      "solvedToday": 0,
+      "solvedToday": 2,
       "solvedBySlot": [
+        4,
         3,
-        2,
         1,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-11-26",
-      "points": 6200,
-      "lastCompletedAt": "2026-11-26T17:18:45.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-11-28",
+      "points": 8100,
+      "lastCompletedAt": "2026-11-28T14:52:59.000Z",
+      "todayCompletedAt": "2026-11-28T14:52:59.000Z"
     },
     "hitika_nathani": {
       "name": "Hitika Nathani",
