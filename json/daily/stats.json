@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:33:22.987Z",
+  "updatedAt": "2026-11-28T18:33:27.007Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -547,7 +547,7 @@
       "totalSolved": 64,
       "currentStreak": 11,
       "longestStreak": 11,
-      "solvedToday": 2,
+      "solvedToday": 0,
       "solvedBySlot": [
         11,
         12,
@@ -559,7 +559,7 @@
       "lastSolvedDate": "2026-11-28",
       "points": 87500,
       "lastCompletedAt": "2026-11-28T15:14:25.000Z",
-      "todayCompletedAt": "2026-11-28T15:14:25.000Z"
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1762,7 +1762,7 @@
       "totalSolved": 6,
       "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         4,
         2,
@@ -1774,7 +1774,7 @@
       "lastSolvedDate": "2026-11-28",
       "points": 5400,
       "lastCompletedAt": "2026-11-28T14:37:15.000Z",
-      "todayCompletedAt": "2026-11-28T14:37:15.000Z"
+      "todayCompletedAt": null
     },
     "rahulsoundatti": {
       "name": "Rahul Soundatti",
@@ -1915,7 +1915,7 @@
       "totalSolved": 8,
       "currentStreak": 1,
       "longestStreak": 2,
-      "solvedToday": 2,
+      "solvedToday": 0,
       "solvedBySlot": [
         4,
         3,
@@ -1927,7 +1927,7 @@
       "lastSolvedDate": "2026-11-28",
       "points": 8100,
       "lastCompletedAt": "2026-11-28T14:52:59.000Z",
-      "todayCompletedAt": "2026-11-28T14:52:59.000Z"
+      "todayCompletedAt": null
     },
     "hitika_nathani": {
       "name": "Hitika Nathani",
@@ -2050,7 +2050,7 @@
       "totalSolved": 10,
       "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         2,
         5,
@@ -2062,7 +2062,7 @@
       "lastSolvedDate": "2026-11-28",
       "points": 10900,
       "lastCompletedAt": "2026-11-27T19:40:35.000Z",
-      "todayCompletedAt": "2026-11-27T19:40:35.000Z"
+      "todayCompletedAt": null
     },
     "sejawtp": {
       "name": "Sejal Jawale",
