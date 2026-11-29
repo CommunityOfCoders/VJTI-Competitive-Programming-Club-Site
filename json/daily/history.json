@@ -1593,5 +1593,82 @@
         "url": "https://codeforces.com/problemset/problem/842/D"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "572A",
+        "name": "Arrays",
+        "rating": 900,
+        "tags": [
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/572/A"
+      },
+      {
+        "slot": 2,
+        "id": "2237B",
+        "name": "Annoying the Ghost",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2237/B"
+      },
+      {
+        "slot": 3,
+        "id": "195B",
+        "name": "After Training",
+        "rating": 1300,
+        "tags": [
+          "data structures",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/195/B"
+      },
+      {
+        "slot": 4,
+        "id": "1523C",
+        "name": "Compression and Expansion",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "data structures",
+          "greedy",
+          "implementation",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1523/C"
+      },
+      {
+        "slot": 5,
+        "id": "1743D",
+        "name": "Problem with Random Tests",
+        "rating": 1700,
+        "tags": [
+          "brute force",
+          "dp",
+          "greedy",
+          "probabilities"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1743/D"
+      },
+      {
+        "slot": 6,
+        "id": "1210C",
+        "name": "Kamil and Making a Stream",
+        "rating": 2000,
+        "tags": [
+          "math",
+          "number theory",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1210/C"
+      }
+    ]
   }
 ]
