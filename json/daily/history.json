@@ -1670,5 +1670,80 @@
         "url": "https://codeforces.com/problemset/problem/1210/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2009B",
+        "name": "osu!mania",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2009/B"
+      },
+      {
+        "slot": 2,
+        "id": "1881C",
+        "name": "Perfect Square",
+        "rating": 1200,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1881/C"
+      },
+      {
+        "slot": 3,
+        "id": "1515C",
+        "name": "Phoenix and Towers",
+        "rating": 1400,
+        "tags": [
+          "constructive algorithms",
+          "data structures",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1515/C"
+      },
+      {
+        "slot": 4,
+        "id": "120F",
+        "name": "Spiders",
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "greedy",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/120/F"
+      },
+      {
+        "slot": 5,
+        "id": "2041D",
+        "name": "Drunken Maze",
+        "rating": 1700,
+        "tags": [
+          "brute force",
+          "dfs and similar",
+          "graphs",
+          "shortest paths"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2041/D"
+      },
+      {
+        "slot": 6,
+        "id": "653C",
+        "name": "Bear and Up-Down",
+        "rating": 1900,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/653/C"
+      }
+    ]
   }
 ]
