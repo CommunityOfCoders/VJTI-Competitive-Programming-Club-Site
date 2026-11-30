@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:33:22.305Z",
+  "updatedAt": "2026-11-30T15:33:25.940Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -1923,25 +1923,28 @@
         "2026-11-28": [
           "2043A",
           "630C"
+        ],
+        "2026-11-30": [
+          "572A"
         ]
       },
       "lateSolves": {},
-      "totalSolved": 8,
-      "currentStreak": 0,
+      "totalSolved": 9,
+      "currentStreak": 1,
       "longestStreak": 2,
-      "solvedToday": 0,
+      "solvedToday": 1,
       "solvedBySlot": [
-        4,
+        5,
         3,
         1,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-11-28",
-      "points": 8100,
-      "lastCompletedAt": "2026-11-28T14:52:59.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-11-30",
+      "points": 9000,
+      "lastCompletedAt": "2026-11-30T13:52:37.000Z",
+      "todayCompletedAt": "2026-11-30T13:52:37.000Z"
     },
     "hitika_nathani": {
       "name": "Hitika Nathani",
