@@ -1745,5 +1745,77 @@
         "url": "https://codeforces.com/problemset/problem/653/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "697A",
+        "name": "Pineapple Incident",
+        "rating": 900,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/697/A"
+      },
+      {
+        "slot": 2,
+        "id": "29A",
+        "name": "Spit Problem",
+        "rating": 1000,
+        "tags": [
+          "brute force"
+        ],
+        "url": "https://codeforces.com/problemset/problem/29/A"
+      },
+      {
+        "slot": 3,
+        "id": "1015B",
+        "name": "Obtaining the String",
+        "rating": 1200,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1015/B"
+      },
+      {
+        "slot": 4,
+        "id": "812C",
+        "name": "Sagheer and Nubian Market",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/812/C"
+      },
+      {
+        "slot": 5,
+        "id": "1610C",
+        "name": "Keshi Is Throwing a Party",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1610/C"
+      },
+      {
+        "slot": 6,
+        "id": "1156C",
+        "name": "Match Points",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "greedy",
+          "sortings",
+          "ternary search",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1156/C"
+      }
+    ]
   }
 ]
