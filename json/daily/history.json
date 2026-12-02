@@ -1817,5 +1817,80 @@
         "url": "https://codeforces.com/problemset/problem/1156/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2247A",
+        "name": "Zero Sum",
+        "rating": 800,
+        "tags": [
+          "constructive algorithms",
+          "dp",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2247/A"
+      },
+      {
+        "slot": 2,
+        "id": "1490C",
+        "name": "Sum of Cubes",
+        "rating": 1100,
+        "tags": [
+          "binary search",
+          "brute force",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1490/C"
+      },
+      {
+        "slot": 3,
+        "id": "814B",
+        "name": "An express train to reveries",
+        "rating": 1300,
+        "tags": [
+          "constructive algorithms"
+        ],
+        "url": "https://codeforces.com/problemset/problem/814/B"
+      },
+      {
+        "slot": 4,
+        "id": "845B",
+        "name": "Luba And The Ticket",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/845/B"
+      },
+      {
+        "slot": 5,
+        "id": "1225D",
+        "name": "Power Products",
+        "rating": 1800,
+        "tags": [
+          "hashing",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1225/D"
+      },
+      {
+        "slot": 6,
+        "id": "1753C",
+        "name": "Wish I Knew How to Sort",
+        "rating": 2000,
+        "tags": [
+          "dp",
+          "math",
+          "probabilities"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1753/C"
+      }
+    ]
   }
 ]
