@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:33:28.333Z",
+  "updatedAt": "2026-12-02T06:33:25.170Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -548,6 +548,13 @@
         ],
         "2026-12-01": [
           "2009B"
+        ],
+        "2026-12-02": [
+          "29A",
+          "1015B",
+          "812C",
+          "1610C",
+          "1156C"
         ]
       },
       "lateSolves": {
@@ -572,25 +579,28 @@
         ],
         "2026-12-01": [
           "2041D",
-          "653C"
+          "653C",
+          "1881C",
+          "1515C",
+          "120F"
         ]
       },
-      "totalSolved": 72,
-      "currentStreak": 14,
-      "longestStreak": 14,
-      "solvedToday": 0,
+      "totalSolved": 77,
+      "currentStreak": 15,
+      "longestStreak": 15,
+      "solvedToday": 5,
       "solvedBySlot": [
         14,
-        13,
-        11,
-        11,
+        14,
         12,
-        11
+        12,
+        13,
+        12
       ],
-      "lastSolvedDate": "2026-12-01",
-      "points": 97700,
-      "lastCompletedAt": "2026-12-01T17:15:16.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-02",
+      "points": 105000,
+      "lastCompletedAt": "2026-12-02T06:27:22.000Z",
+      "todayCompletedAt": "2026-12-02T06:27:22.000Z"
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
