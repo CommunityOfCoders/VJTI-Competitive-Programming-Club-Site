@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:33:24.823Z",
+  "updatedAt": "2026-12-03T18:33:58.530Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -556,6 +556,9 @@
           "1610C",
           "1156C",
           "697A"
+        ],
+        "2026-12-03": [
+          "1225D"
         ]
       },
       "lateSolves": {
@@ -586,21 +589,21 @@
           "120F"
         ]
       },
-      "totalSolved": 78,
-      "currentStreak": 15,
-      "longestStreak": 15,
+      "totalSolved": 79,
+      "currentStreak": 16,
+      "longestStreak": 16,
       "solvedToday": 0,
       "solvedBySlot": [
         15,
         14,
         12,
         12,
-        13,
+        14,
         12
       ],
-      "lastSolvedDate": "2026-12-02",
-      "points": 105900,
-      "lastCompletedAt": "2026-12-02T06:30:53.000Z",
+      "lastSolvedDate": "2026-12-03",
+      "points": 107700,
+      "lastCompletedAt": "2026-12-03T18:06:47.000Z",
       "todayCompletedAt": null
     },
     "kamathvivek91": {
@@ -1359,7 +1362,7 @@
       "totalSolved": 15,
       "currentStreak": 1,
       "longestStreak": 6,
-      "solvedToday": 2,
+      "solvedToday": 0,
       "solvedBySlot": [
         2,
         4,
@@ -1371,7 +1374,7 @@
       "lastSolvedDate": "2026-12-03",
       "points": 19400,
       "lastCompletedAt": "2026-12-03T11:39:41.000Z",
-      "todayCompletedAt": "2026-12-03T11:39:41.000Z"
+      "todayCompletedAt": null
     },
     "pandeypranshu201": {
       "name": "Pranshu Pandey",
@@ -1392,7 +1395,7 @@
       "totalSolved": 2,
       "currentStreak": 1,
       "longestStreak": 1,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         2,
         0,
@@ -1404,7 +1407,7 @@
       "lastSolvedDate": "2026-12-03",
       "points": 1800,
       "lastCompletedAt": "2026-12-03T14:59:04.000Z",
-      "todayCompletedAt": "2026-12-03T14:59:04.000Z"
+      "todayCompletedAt": null
     },
     "sunandapandit53": {
       "name": "Sunanda Pandit",
@@ -1972,7 +1975,7 @@
       },
       "lateSolves": {},
       "totalSolved": 12,
-      "currentStreak": 3,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
