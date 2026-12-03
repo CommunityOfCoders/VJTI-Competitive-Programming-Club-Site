@@ -1892,5 +1892,86 @@
         "url": "https://codeforces.com/problemset/problem/1753/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "412A",
+        "name": "Poster",
+        "rating": 900,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/412/A"
+      },
+      {
+        "slot": 2,
+        "id": "1593C",
+        "name": "Save More Mice",
+        "rating": 1000,
+        "tags": [
+          "binary search",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1593/C"
+      },
+      {
+        "slot": 3,
+        "id": "1676G",
+        "name": "White-Black Balanced Subtrees",
+        "rating": 1300,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1676/G"
+      },
+      {
+        "slot": 4,
+        "id": "630L",
+        "name": "Cracking the Code",
+        "rating": 1400,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/630/L"
+      },
+      {
+        "slot": 5,
+        "id": "2032D",
+        "name": "Genokraken",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms",
+          "data structures",
+          "graphs",
+          "greedy",
+          "implementation",
+          "interactive",
+          "trees",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2032/D"
+      },
+      {
+        "slot": 6,
+        "id": "1731E",
+        "name": "Graph Cost",
+        "rating": 2000,
+        "tags": [
+          "dp",
+          "greedy",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1731/E"
+      }
+    ]
   }
 ]
