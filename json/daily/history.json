@@ -1973,5 +1973,77 @@
         "url": "https://codeforces.com/problemset/problem/1731/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1159A",
+        "name": "A pile of stones",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1159/A"
+      },
+      {
+        "slot": 2,
+        "id": "1618C",
+        "name": "Paint the Array",
+        "rating": 1100,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1618/C"
+      },
+      {
+        "slot": 3,
+        "id": "2000D",
+        "name": "Right Left Wrong",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2000/D"
+      },
+      {
+        "slot": 4,
+        "id": "1095C",
+        "name": "Powers Of Two",
+        "rating": 1400,
+        "tags": [
+          "bitmasks",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1095/C"
+      },
+      {
+        "slot": 5,
+        "id": "483B",
+        "name": "Friends and Presents",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/483/B"
+      },
+      {
+        "slot": 6,
+        "id": "1763C",
+        "name": "Another Array Problem",
+        "rating": 2000,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1763/C"
+      }
+    ]
   }
 ]
