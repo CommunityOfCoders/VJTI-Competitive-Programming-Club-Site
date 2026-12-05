@@ -2045,5 +2045,80 @@
         "url": "https://codeforces.com/problemset/problem/1763/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1140A",
+        "name": "Detective Book",
+        "rating": 1000,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1140/A"
+      },
+      {
+        "slot": 2,
+        "id": "2132C1",
+        "name": "The Cunning Seller (easy version)",
+        "rating": 1000,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2132/C1"
+      },
+      {
+        "slot": 3,
+        "id": "1536B",
+        "name": "Prinzessin der Verurteilung",
+        "rating": 1200,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1536/B"
+      },
+      {
+        "slot": 4,
+        "id": "1208B",
+        "name": "Uniqueness",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "brute force",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1208/B"
+      },
+      {
+        "slot": 5,
+        "id": "747D",
+        "name": "Winter Is Coming",
+        "rating": 1800,
+        "tags": [
+          "dp",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/747/D"
+      },
+      {
+        "slot": 6,
+        "id": "1575D",
+        "name": "Divisible by Twenty-Five",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "dfs and similar",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1575/D"
+      }
+    ]
   }
 ]
