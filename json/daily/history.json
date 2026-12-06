@@ -2120,5 +2120,83 @@
         "url": "https://codeforces.com/problemset/problem/1575/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "510A",
+        "name": "Fox And Snake",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/510/A"
+      },
+      {
+        "slot": 2,
+        "id": "1373A",
+        "name": "Donut Shops",
+        "rating": 1000,
+        "tags": [
+          "greedy",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1373/A"
+      },
+      {
+        "slot": 3,
+        "id": "1279B",
+        "name": "Verse For Santa",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1279/B"
+      },
+      {
+        "slot": 4,
+        "id": "165C",
+        "name": "Another Problem on Strings",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "brute force",
+          "dp",
+          "math",
+          "strings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/165/C"
+      },
+      {
+        "slot": 5,
+        "id": "229B",
+        "name": "Planets",
+        "rating": 1700,
+        "tags": [
+          "binary search",
+          "data structures",
+          "graphs",
+          "shortest paths"
+        ],
+        "url": "https://codeforces.com/problemset/problem/229/B"
+      },
+      {
+        "slot": 6,
+        "id": "8C",
+        "name": "Looking for Order",
+        "rating": 2000,
+        "tags": [
+          "bitmasks",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/8/C"
+      }
+    ]
   }
 ]
