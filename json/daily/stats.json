@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:51:29.794Z",
+  "updatedAt": "2026-12-06T18:33:25.483Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -601,7 +601,7 @@
       "totalSolved": 82,
       "currentStreak": 19,
       "longestStreak": 19,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         16,
         14,
@@ -613,7 +613,7 @@
       "lastSolvedDate": "2026-12-06",
       "points": 111400,
       "lastCompletedAt": "2026-12-06T15:54:56.000Z",
-      "todayCompletedAt": "2026-12-06T15:54:56.000Z"
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1700,7 +1700,8 @@
           "1593C"
         ],
         "2026-12-06": [
-          "1140A"
+          "1140A",
+          "2132C1"
         ]
       },
       "lateSolves": {
@@ -1708,22 +1709,22 @@
           "1941B"
         ]
       },
-      "totalSolved": 3,
+      "totalSolved": 4,
       "currentStreak": 1,
       "longestStreak": 1,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         2,
-        1,
+        2,
         0,
         0,
         0,
         0
       ],
       "lastSolvedDate": "2026-12-06",
-      "points": 2800,
-      "lastCompletedAt": "2026-12-06T15:20:49.000Z",
-      "todayCompletedAt": "2026-12-06T15:20:49.000Z"
+      "points": 3800,
+      "lastCompletedAt": "2026-12-06T17:52:14.000Z",
+      "todayCompletedAt": null
     },
     "paramgosar13": {
       "name": "Param Gosar",
@@ -2010,7 +2011,7 @@
         ]
       },
       "totalSolved": 14,
-      "currentStreak": 2,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
@@ -2153,7 +2154,7 @@
       "totalSolved": 12,
       "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         3,
         6,
@@ -2165,7 +2166,7 @@
       "lastSolvedDate": "2026-12-06",
       "points": 12900,
       "lastCompletedAt": "2026-12-06T15:23:29.000Z",
-      "todayCompletedAt": "2026-12-06T15:23:29.000Z"
+      "todayCompletedAt": null
     },
     "sejawtp": {
       "name": "Sejal Jawale",
