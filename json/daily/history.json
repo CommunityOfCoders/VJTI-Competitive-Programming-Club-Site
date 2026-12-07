@@ -2198,5 +2198,78 @@
         "url": "https://codeforces.com/problemset/problem/8/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1514A",
+        "name": "Perfectly Imperfect Array",
+        "rating": 800,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1514/A"
+      },
+      {
+        "slot": 2,
+        "id": "706B",
+        "name": "Interesting drink",
+        "rating": 1100,
+        "tags": [
+          "binary search",
+          "dp",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/706/B"
+      },
+      {
+        "slot": 3,
+        "id": "2145C",
+        "name": "Monocarp's String",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "greedy",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2145/C"
+      },
+      {
+        "slot": 4,
+        "id": "632B",
+        "name": "Alice, Bob, Two Teams",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "constructive algorithms"
+        ],
+        "url": "https://codeforces.com/problemset/problem/632/B"
+      },
+      {
+        "slot": 5,
+        "id": "106C",
+        "name": "Buns",
+        "rating": 1700,
+        "tags": [
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/106/C"
+      },
+      {
+        "slot": 6,
+        "id": "1009E",
+        "name": "Intercity Travelling",
+        "rating": 2000,
+        "tags": [
+          "combinatorics",
+          "math",
+          "probabilities"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1009/E"
+      }
+    ]
   }
 ]
