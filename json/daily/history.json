@@ -2271,5 +2271,78 @@
         "url": "https://codeforces.com/problemset/problem/1009/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1251A",
+        "name": "Broken Keyboard",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "strings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1251/A"
+      },
+      {
+        "slot": 2,
+        "id": "121A",
+        "name": "Lucky Sum",
+        "rating": 1100,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/121/A"
+      },
+      {
+        "slot": 3,
+        "id": "659B",
+        "name": "Qualifying Contest",
+        "rating": 1300,
+        "tags": [
+          "constructive algorithms",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/659/B"
+      },
+      {
+        "slot": 4,
+        "id": "977E",
+        "name": "Cyclic Components",
+        "rating": 1500,
+        "tags": [
+          "dfs and similar",
+          "dsu",
+          "graphs"
+        ],
+        "url": "https://codeforces.com/problemset/problem/977/E"
+      },
+      {
+        "slot": 5,
+        "id": "1324F",
+        "name": "Maximum White Subtree",
+        "rating": 1800,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1324/F"
+      },
+      {
+        "slot": 6,
+        "id": "501D",
+        "name": "Misha and Permutations Summation",
+        "rating": 2000,
+        "tags": [
+          "data structures"
+        ],
+        "url": "https://codeforces.com/problemset/problem/501/D"
+      }
+    ]
   }
 ]
