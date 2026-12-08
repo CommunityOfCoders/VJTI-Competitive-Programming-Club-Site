@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:33:23.006Z",
+  "updatedAt": "2026-12-08T18:33:25.295Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -573,7 +573,8 @@
           "1373A"
         ],
         "2026-12-08": [
-          "1009E"
+          "1009E",
+          "106C"
         ]
       },
       "lateSolves": {
@@ -604,22 +605,22 @@
           "120F"
         ]
       },
-      "totalSolved": 84,
+      "totalSolved": 85,
       "currentStreak": 21,
       "longestStreak": 21,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         16,
         15,
         12,
         14,
-        14,
+        15,
         13
       ],
       "lastSolvedDate": "2026-12-08",
-      "points": 114400,
-      "lastCompletedAt": "2026-12-08T15:18:40.000Z",
-      "todayCompletedAt": "2026-12-08T15:18:40.000Z"
+      "points": 116100,
+      "lastCompletedAt": "2026-12-08T18:28:40.000Z",
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1708,6 +1709,9 @@
         "2026-12-06": [
           "1140A",
           "2132C1"
+        ],
+        "2026-12-08": [
+          "1514A"
         ]
       },
       "lateSolves": {
@@ -1715,21 +1719,21 @@
           "1941B"
         ]
       },
-      "totalSolved": 4,
-      "currentStreak": 0,
+      "totalSolved": 5,
+      "currentStreak": 1,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
-        2,
+        3,
         2,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-06",
-      "points": 3800,
-      "lastCompletedAt": "2026-12-06T17:52:14.000Z",
+      "lastSolvedDate": "2026-12-08",
+      "points": 4600,
+      "lastCompletedAt": "2026-12-08T18:09:17.000Z",
       "todayCompletedAt": null
     },
     "paramgosar13": {
@@ -2020,7 +2024,7 @@
         ]
       },
       "totalSolved": 15,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
