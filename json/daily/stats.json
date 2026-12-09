@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:33:20.461Z",
+  "updatedAt": "2026-12-09T15:33:34.372Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -575,6 +575,9 @@
         "2026-12-08": [
           "1009E",
           "106C"
+        ],
+        "2026-12-09": [
+          "121A"
         ]
       },
       "lateSolves": {
@@ -605,22 +608,22 @@
           "120F"
         ]
       },
-      "totalSolved": 85,
-      "currentStreak": 21,
-      "longestStreak": 21,
-      "solvedToday": 0,
+      "totalSolved": 86,
+      "currentStreak": 22,
+      "longestStreak": 22,
+      "solvedToday": 1,
       "solvedBySlot": [
         16,
-        15,
+        16,
         12,
         14,
         15,
         13
       ],
-      "lastSolvedDate": "2026-12-08",
-      "points": 116100,
-      "lastCompletedAt": "2026-12-08T18:28:40.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-09",
+      "points": 117200,
+      "lastCompletedAt": "2026-12-09T15:04:01.000Z",
+      "todayCompletedAt": "2026-12-09T15:04:01.000Z"
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1545,24 +1548,28 @@
     "yashsawant0903": {
       "name": "Yash Sawant",
       "cfHandle": "yashsawant0903",
-      "solves": {},
+      "solves": {
+        "2026-12-09": [
+          "1251A"
+        ]
+      },
       "lateSolves": {},
-      "totalSolved": 0,
-      "currentStreak": 0,
-      "longestStreak": 0,
-      "solvedToday": 0,
+      "totalSolved": 1,
+      "currentStreak": 1,
+      "longestStreak": 1,
+      "solvedToday": 1,
       "solvedBySlot": [
-        0,
+        1,
         0,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": null,
-      "points": 0,
-      "lastCompletedAt": null,
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-09",
+      "points": 1000,
+      "lastCompletedAt": "2026-12-09T13:26:38.000Z",
+      "todayCompletedAt": "2026-12-09T13:26:38.000Z"
     },
     "rushil23shah": {
       "name": "Rushil Shah",
