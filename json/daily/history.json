@@ -2344,5 +2344,84 @@
         "url": "https://codeforces.com/problemset/problem/501/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2048A",
+        "name": "Kevin and Combination Lock",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2048/A"
+      },
+      {
+        "slot": 2,
+        "id": "257A",
+        "name": "Sockets",
+        "rating": 1100,
+        "tags": [
+          "greedy",
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/257/A"
+      },
+      {
+        "slot": 3,
+        "id": "787B",
+        "name": "Not Afraid",
+        "rating": 1300,
+        "tags": [
+          "greedy",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/787/B"
+      },
+      {
+        "slot": 4,
+        "id": "2010C1",
+        "name": "Message Transmission Error (easy version)",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2010/C1"
+      },
+      {
+        "slot": 5,
+        "id": "1451D",
+        "name": "Circle Game",
+        "rating": 1700,
+        "tags": [
+          "games",
+          "geometry",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1451/D"
+      },
+      {
+        "slot": 6,
+        "id": "1238D",
+        "name": "AB-string",
+        "rating": 1900,
+        "tags": [
+          "binary search",
+          "combinatorics",
+          "dp",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1238/D"
+      }
+    ]
   }
 ]
