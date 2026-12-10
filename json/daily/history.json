@@ -2423,5 +2423,79 @@
         "url": "https://codeforces.com/problemset/problem/1238/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1487A",
+        "name": "Arena",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1487/A"
+      },
+      {
+        "slot": 2,
+        "id": "812A",
+        "name": "Sagheer and Crossroads",
+        "rating": 1200,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/812/A"
+      },
+      {
+        "slot": 3,
+        "id": "489C",
+        "name": "Given Length and Sum of Digits...",
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/489/C"
+      },
+      {
+        "slot": 4,
+        "id": "1932C",
+        "name": "LR-remainders",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "data structures",
+          "implementation",
+          "math",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1932/C"
+      },
+      {
+        "slot": 5,
+        "id": "873D",
+        "name": "Merge Sort",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms",
+          "divide and conquer"
+        ],
+        "url": "https://codeforces.com/problemset/problem/873/D"
+      },
+      {
+        "slot": 6,
+        "id": "61E",
+        "name": "Enemy is weak",
+        "rating": 1900,
+        "tags": [
+          "data structures",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/61/E"
+      }
+    ]
   }
 ]
