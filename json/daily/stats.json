@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:33:21.818Z",
+  "updatedAt": "2026-12-12T18:33:20.171Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -620,7 +620,7 @@
       "totalSolved": 89,
       "currentStreak": 25,
       "longestStreak": 25,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         17,
         16,
@@ -632,7 +632,7 @@
       "lastSolvedDate": "2026-12-12",
       "points": 120900,
       "lastCompletedAt": "2026-12-12T09:58:40.000Z",
-      "todayCompletedAt": "2026-12-12T09:58:40.000Z"
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
