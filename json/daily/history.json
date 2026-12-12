@@ -2570,5 +2570,76 @@
         "url": "https://codeforces.com/problemset/problem/1556/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1201A",
+        "name": "Important Exam",
+        "rating": 900,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1201/A"
+      },
+      {
+        "slot": 2,
+        "id": "792A",
+        "name": "New Bus Route",
+        "rating": 1100,
+        "tags": [
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/792/A"
+      },
+      {
+        "slot": 3,
+        "id": "340A",
+        "name": "The Wall",
+        "rating": 1200,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/340/A"
+      },
+      {
+        "slot": 4,
+        "id": "704A",
+        "name": "Thor",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "data structures",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/704/A"
+      },
+      {
+        "slot": 5,
+        "id": "467C",
+        "name": "George and Job",
+        "rating": 1700,
+        "tags": [
+          "dp",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/467/C"
+      },
+      {
+        "slot": 6,
+        "id": "237E",
+        "name": "Build String",
+        "rating": 2000,
+        "tags": [
+          "flows",
+          "graphs"
+        ],
+        "url": "https://codeforces.com/problemset/problem/237/E"
+      }
+    ]
   }
 ]
