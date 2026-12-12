@@ -1177,5 +1177,14 @@
     "cf_username": "sumwan",
     "cses_id": null,
     "inClub": false
+  },
+  "BigWardon":{
+    "name" : "Chaitanya Satish Bhoyar",
+    "year": "FY",
+    "lc_username": "BigWardonVJTI",
+    "cc_username":"bigwardon_1",
+    "cf_username":"srbhoyar1401",
+    "cses_id": null,
+    "inClub": false
   }
 }
