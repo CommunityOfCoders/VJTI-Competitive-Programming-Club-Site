@@ -2641,5 +2641,82 @@
         "url": "https://codeforces.com/problemset/problem/237/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1873D",
+        "name": "1D Eraser",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1873/D"
+      },
+      {
+        "slot": 2,
+        "id": "505A",
+        "name": "Mr. Kitayuta's Gift",
+        "rating": 1100,
+        "tags": [
+          "brute force",
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/505/A"
+      },
+      {
+        "slot": 3,
+        "id": "1365B",
+        "name": "Trouble Sort",
+        "rating": 1300,
+        "tags": [
+          "constructive algorithms",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1365/B"
+      },
+      {
+        "slot": 4,
+        "id": "837B",
+        "name": "Flag of Berland",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/837/B"
+      },
+      {
+        "slot": 5,
+        "id": "200D",
+        "name": "Programming Language",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "brute force",
+          "expression parsing",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/200/D"
+      },
+      {
+        "slot": 6,
+        "id": "792C",
+        "name": "Divide by Three",
+        "rating": 2000,
+        "tags": [
+          "dp",
+          "greedy",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/792/C"
+      }
+    ]
   }
 ]
