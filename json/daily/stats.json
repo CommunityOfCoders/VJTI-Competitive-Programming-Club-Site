@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:33:22.303Z",
+  "updatedAt": "2026-12-13T15:02:24.946Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -587,6 +587,9 @@
         ],
         "2026-12-12": [
           "535A"
+        ],
+        "2026-12-13": [
+          "340A"
         ]
       },
       "lateSolves": {
@@ -617,22 +620,22 @@
           "120F"
         ]
       },
-      "totalSolved": 89,
-      "currentStreak": 25,
-      "longestStreak": 25,
-      "solvedToday": 0,
+      "totalSolved": 90,
+      "currentStreak": 26,
+      "longestStreak": 26,
+      "solvedToday": 1,
       "solvedBySlot": [
         17,
         16,
-        13,
+        14,
         15,
         15,
         13
       ],
-      "lastSolvedDate": "2026-12-12",
-      "points": 120900,
-      "lastCompletedAt": "2026-12-12T09:58:40.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-13",
+      "points": 122100,
+      "lastCompletedAt": "2026-12-13T14:05:56.000Z",
+      "todayCompletedAt": "2026-12-13T14:05:56.000Z"
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1735,6 +1738,11 @@
         ],
         "2026-12-10": [
           "257A"
+        ],
+        "2026-12-13": [
+          "1201A",
+          "792A",
+          "340A"
         ]
       },
       "lateSolves": {
@@ -1745,22 +1753,22 @@
           "2048A"
         ]
       },
-      "totalSolved": 6,
-      "currentStreak": 0,
+      "totalSolved": 9,
+      "currentStreak": 1,
       "longestStreak": 1,
-      "solvedToday": 0,
+      "solvedToday": 3,
       "solvedBySlot": [
-        3,
-        3,
-        0,
+        4,
+        4,
+        1,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-10",
-      "points": 5700,
-      "lastCompletedAt": "2026-12-10T15:28:43.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-13",
+      "points": 8900,
+      "lastCompletedAt": "2026-12-13T14:10:34.000Z",
+      "todayCompletedAt": "2026-12-13T14:10:34.000Z"
     },
     "paramgosar13": {
       "name": "Param Gosar",
@@ -1982,7 +1990,11 @@
       "name": "Vansh Vora",
       "cfHandle": "Vanshvora_",
       "solves": {},
-      "lateSolves": {},
+      "lateSolves": {
+        "2026-12-07": [
+          "1373A"
+        ]
+      },
       "totalSolved": 0,
       "currentStreak": 0,
       "longestStreak": 0,
@@ -2047,6 +2059,9 @@
       "lateSolves": {
         "2026-12-04": [
           "1593C"
+        ],
+        "2026-12-07": [
+          "1373A"
         ]
       },
       "totalSolved": 15,
