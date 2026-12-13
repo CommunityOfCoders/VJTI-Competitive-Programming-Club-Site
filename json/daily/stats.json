@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:33:20.171Z",
+  "updatedAt": "2026-12-13T09:33:22.303Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -2139,24 +2139,28 @@
     "preetjain0241": {
       "name": "Preet Jain",
       "cfHandle": "preetjain0241",
-      "solves": {},
+      "solves": {
+        "2026-12-13": [
+          "1201A"
+        ]
+      },
       "lateSolves": {},
-      "totalSolved": 0,
-      "currentStreak": 0,
-      "longestStreak": 0,
-      "solvedToday": 0,
+      "totalSolved": 1,
+      "currentStreak": 1,
+      "longestStreak": 1,
+      "solvedToday": 1,
       "solvedBySlot": [
-        0,
+        1,
         0,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": null,
-      "points": 0,
-      "lastCompletedAt": null,
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-13",
+      "points": 900,
+      "lastCompletedAt": "2026-12-13T09:18:53.000Z",
+      "todayCompletedAt": "2026-12-13T09:18:53.000Z"
     },
     "rohitpawar6459": {
       "name": "Rohit Pawar",
