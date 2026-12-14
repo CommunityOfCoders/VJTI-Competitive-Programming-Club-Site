@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:33:25.330Z",
+  "updatedAt": "2026-12-14T18:33:24.631Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -626,7 +626,7 @@
       "totalSolved": 91,
       "currentStreak": 27,
       "longestStreak": 27,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         17,
         17,
@@ -638,7 +638,7 @@
       "lastSolvedDate": "2026-12-14",
       "points": 123200,
       "lastCompletedAt": "2026-12-14T08:33:07.000Z",
-      "todayCompletedAt": "2026-12-14T08:33:07.000Z"
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -835,7 +835,7 @@
       "totalSolved": 14,
       "currentStreak": 1,
       "longestStreak": 7,
-      "solvedToday": 3,
+      "solvedToday": 0,
       "solvedBySlot": [
         9,
         3,
@@ -847,7 +847,7 @@
       "lastSolvedDate": "2026-12-14",
       "points": 13400,
       "lastCompletedAt": "2026-12-14T10:32:18.000Z",
-      "todayCompletedAt": "2026-12-14T10:32:18.000Z"
+      "todayCompletedAt": null
     },
     "yashsd9911": {
       "name": "Yash Deshmukh",
@@ -1762,7 +1762,7 @@
         ]
       },
       "totalSolved": 9,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
@@ -2173,7 +2173,7 @@
       },
       "lateSolves": {},
       "totalSolved": 1,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
