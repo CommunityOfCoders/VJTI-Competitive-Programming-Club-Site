@@ -2718,5 +2718,80 @@
         "url": "https://codeforces.com/problemset/problem/792/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "919A",
+        "name": "Supermarket",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/919/A"
+      },
+      {
+        "slot": 2,
+        "id": "1288A",
+        "name": "Deadline",
+        "rating": 1100,
+        "tags": [
+          "binary search",
+          "brute force",
+          "math",
+          "ternary search"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1288/A"
+      },
+      {
+        "slot": 3,
+        "id": "1178B",
+        "name": "WOW Factor",
+        "rating": 1300,
+        "tags": [
+          "dp",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1178/B"
+      },
+      {
+        "slot": 4,
+        "id": "847B",
+        "name": "Preparing for Merge Sort",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "data structures"
+        ],
+        "url": "https://codeforces.com/problemset/problem/847/B"
+      },
+      {
+        "slot": 5,
+        "id": "739A",
+        "name": "Alyona and mex",
+        "rating": 1700,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/739/A"
+      },
+      {
+        "slot": 6,
+        "id": "448C",
+        "name": "Painting Fence",
+        "rating": 1900,
+        "tags": [
+          "divide and conquer",
+          "dp",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/448/C"
+      }
+    ]
   }
 ]
