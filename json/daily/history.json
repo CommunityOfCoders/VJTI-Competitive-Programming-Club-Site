@@ -2793,5 +2793,84 @@
         "url": "https://codeforces.com/problemset/problem/448/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2149A",
+        "name": "Be Positive",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2149/A"
+      },
+      {
+        "slot": 2,
+        "id": "1763B",
+        "name": "Incinerate",
+        "rating": 1200,
+        "tags": [
+          "binary search",
+          "brute force",
+          "data structures",
+          "implementation",
+          "math",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1763/B"
+      },
+      {
+        "slot": 3,
+        "id": "1197C",
+        "name": "Array Splitting",
+        "rating": 1400,
+        "tags": [
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1197/C"
+      },
+      {
+        "slot": 4,
+        "id": "1379B",
+        "name": "Dubious Cyrpto",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "brute force",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1379/B"
+      },
+      {
+        "slot": 5,
+        "id": "1622C",
+        "name": "Set or Decrease",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "brute force",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1622/C"
+      },
+      {
+        "slot": 6,
+        "id": "1992G",
+        "name": "Ultra-Meow",
+        "rating": 2000,
+        "tags": [
+          "combinatorics",
+          "dp",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1992/G"
+      }
+    ]
   }
 ]
