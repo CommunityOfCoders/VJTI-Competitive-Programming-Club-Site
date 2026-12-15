@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:33:24.631Z",
+  "updatedAt": "2026-12-15T09:33:23.644Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -918,24 +918,29 @@
     "prathammuley1911": {
       "name": "Pratham Muley",
       "cfHandle": "prathammuley19106",
-      "solves": {},
+      "solves": {
+        "2026-12-15": [
+          "919A",
+          "1288A"
+        ]
+      },
       "lateSolves": {},
-      "totalSolved": 0,
-      "currentStreak": 0,
-      "longestStreak": 0,
-      "solvedToday": 0,
+      "totalSolved": 2,
+      "currentStreak": 1,
+      "longestStreak": 1,
+      "solvedToday": 2,
       "solvedBySlot": [
-        0,
-        0,
+        1,
+        1,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": null,
-      "points": 0,
-      "lastCompletedAt": null,
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-15",
+      "points": 1900,
+      "lastCompletedAt": "2026-12-15T06:45:23.000Z",
+      "todayCompletedAt": "2026-12-15T06:45:23.000Z"
     },
     "jaypatil2415": {
       "name": "Jay Patil",
@@ -1394,6 +1399,10 @@
         ],
         "2026-12-04": [
           "630L"
+        ],
+        "2026-12-15": [
+          "1178B",
+          "847B"
         ]
       },
       "lateSolves": {
@@ -1401,22 +1410,22 @@
           "703B"
         ]
       },
-      "totalSolved": 16,
-      "currentStreak": 0,
+      "totalSolved": 18,
+      "currentStreak": 1,
       "longestStreak": 6,
-      "solvedToday": 0,
+      "solvedToday": 2,
       "solvedBySlot": [
         2,
         4,
-        4,
         5,
+        6,
         1,
         0
       ],
-      "lastSolvedDate": "2026-12-04",
-      "points": 20800,
-      "lastCompletedAt": "2026-12-04T18:05:12.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2026-12-15",
+      "points": 23700,
+      "lastCompletedAt": "2026-12-15T07:59:43.000Z",
+      "todayCompletedAt": "2026-12-15T07:59:43.000Z"
     },
     "pandeypranshu201": {
       "name": "Pranshu Pandey",
