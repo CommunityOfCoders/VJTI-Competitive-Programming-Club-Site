@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:33:24.066Z",
+  "updatedAt": "2026-12-15T18:33:32.847Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -629,7 +629,7 @@
       "totalSolved": 92,
       "currentStreak": 28,
       "longestStreak": 28,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         17,
         17,
@@ -641,7 +641,7 @@
       "lastSolvedDate": "2026-12-15",
       "points": 124900,
       "lastCompletedAt": "2026-12-15T11:11:18.000Z",
-      "todayCompletedAt": "2026-12-15T11:11:18.000Z"
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -836,7 +836,7 @@
       },
       "lateSolves": {},
       "totalSolved": 14,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 7,
       "solvedToday": 0,
       "solvedBySlot": [
@@ -931,7 +931,7 @@
       "totalSolved": 2,
       "currentStreak": 1,
       "longestStreak": 1,
-      "solvedToday": 2,
+      "solvedToday": 0,
       "solvedBySlot": [
         1,
         1,
@@ -943,7 +943,7 @@
       "lastSolvedDate": "2026-12-15",
       "points": 1900,
       "lastCompletedAt": "2026-12-15T06:45:23.000Z",
-      "todayCompletedAt": "2026-12-15T06:45:23.000Z"
+      "todayCompletedAt": null
     },
     "jaypatil2415": {
       "name": "Jay Patil",
@@ -1416,7 +1416,7 @@
       "totalSolved": 18,
       "currentStreak": 1,
       "longestStreak": 6,
-      "solvedToday": 2,
+      "solvedToday": 0,
       "solvedBySlot": [
         2,
         4,
@@ -1428,7 +1428,7 @@
       "lastSolvedDate": "2026-12-15",
       "points": 23700,
       "lastCompletedAt": "2026-12-15T07:59:43.000Z",
-      "todayCompletedAt": "2026-12-15T07:59:43.000Z"
+      "todayCompletedAt": null
     },
     "pandeypranshu201": {
       "name": "Pranshu Pandey",
@@ -1779,7 +1779,7 @@
       "totalSolved": 10,
       "currentStreak": 1,
       "longestStreak": 1,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         4,
         4,
@@ -1791,7 +1791,7 @@
       "lastSolvedDate": "2026-12-15",
       "points": 10200,
       "lastCompletedAt": "2026-12-15T14:22:37.000Z",
-      "todayCompletedAt": "2026-12-15T14:22:37.000Z"
+      "todayCompletedAt": null
     },
     "paramgosar13": {
       "name": "Param Gosar",
@@ -2246,7 +2246,7 @@
       "totalSolved": 13,
       "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         3,
         6,
@@ -2258,7 +2258,7 @@
       "lastSolvedDate": "2026-12-15",
       "points": 14200,
       "lastCompletedAt": "2026-12-15T14:18:21.000Z",
-      "todayCompletedAt": "2026-12-15T14:18:21.000Z"
+      "todayCompletedAt": null
     },
     "sejawtp": {
       "name": "Sejal Jawale",
