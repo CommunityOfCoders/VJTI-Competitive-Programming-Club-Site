@@ -2872,5 +2872,83 @@
         "url": "https://codeforces.com/problemset/problem/1992/G"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2267B",
+        "name": "Fashionable Array",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2267/B"
+      },
+      {
+        "slot": 2,
+        "id": "255B",
+        "name": "Code Parsing",
+        "rating": 1200,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/255/B"
+      },
+      {
+        "slot": 3,
+        "id": "1650D",
+        "name": "Twist the Permutation",
+        "rating": 1300,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1650/D"
+      },
+      {
+        "slot": 4,
+        "id": "2018A",
+        "name": "Cards Partition",
+        "rating": 1600,
+        "tags": [
+          "2-sat",
+          "brute force",
+          "greedy",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2018/A"
+      },
+      {
+        "slot": 5,
+        "id": "1528A",
+        "name": "Parsa's Humongous Tree",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar",
+          "divide and conquer",
+          "dp",
+          "greedy",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1528/A"
+      },
+      {
+        "slot": 6,
+        "id": "687C",
+        "name": "The Values You Can Make",
+        "rating": 1900,
+        "tags": [
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/687/C"
+      }
+    ]
   }
 ]
