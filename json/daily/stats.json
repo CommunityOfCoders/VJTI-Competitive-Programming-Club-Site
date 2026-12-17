@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:33:24.926Z",
+  "updatedAt": "2026-12-17T18:33:31.744Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -635,7 +635,7 @@
       "totalSolved": 94,
       "currentStreak": 30,
       "longestStreak": 30,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         17,
         17,
@@ -647,7 +647,7 @@
       "lastSolvedDate": "2026-12-17",
       "points": 128500,
       "lastCompletedAt": "2026-12-17T08:20:33.000Z",
-      "todayCompletedAt": "2026-12-17T08:20:33.000Z"
+      "todayCompletedAt": null
     },
     "kamathvivek91": {
       "name": "Vivek Kamath",
@@ -1772,6 +1772,9 @@
         ],
         "2026-12-15": [
           "1178B"
+        ],
+        "2026-12-17": [
+          "255B"
         ]
       },
       "lateSolves": {
@@ -1782,21 +1785,21 @@
           "2048A"
         ]
       },
-      "totalSolved": 10,
-      "currentStreak": 0,
+      "totalSolved": 11,
+      "currentStreak": 1,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
         4,
-        4,
+        5,
         2,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-15",
-      "points": 10200,
-      "lastCompletedAt": "2026-12-15T14:22:37.000Z",
+      "lastSolvedDate": "2026-12-17",
+      "points": 11400,
+      "lastCompletedAt": "2026-12-17T15:28:06.000Z",
       "todayCompletedAt": null
     },
     "paramgosar13": {
@@ -2242,6 +2245,9 @@
         ],
         "2026-12-15": [
           "1178B"
+        ],
+        "2026-12-17": [
+          "255B"
         ]
       },
       "lateSolves": {
@@ -2249,21 +2255,21 @@
           "352B"
         ]
       },
-      "totalSolved": 13,
-      "currentStreak": 0,
+      "totalSolved": 14,
+      "currentStreak": 1,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
         3,
-        6,
+        7,
         4,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-15",
-      "points": 14200,
-      "lastCompletedAt": "2026-12-15T14:18:21.000Z",
+      "lastSolvedDate": "2026-12-17",
+      "points": 15400,
+      "lastCompletedAt": "2026-12-17T15:50:29.000Z",
       "todayCompletedAt": null
     },
     "sejawtp": {
