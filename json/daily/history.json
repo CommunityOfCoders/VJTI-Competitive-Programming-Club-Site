@@ -2950,5 +2950,78 @@
         "url": "https://codeforces.com/problemset/problem/687/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1486A",
+        "name": "Shifting Stacks",
+        "rating": 900,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1486/A"
+      },
+      {
+        "slot": 2,
+        "id": "2103B",
+        "name": "Binary Typewriter",
+        "rating": 1100,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2103/B"
+      },
+      {
+        "slot": 3,
+        "id": "472C",
+        "name": "Design Tutorial: Make It Nondeterministic",
+        "rating": 1400,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/472/C"
+      },
+      {
+        "slot": 4,
+        "id": "584B",
+        "name": "Kolya and Tanya ",
+        "rating": 1500,
+        "tags": [
+          "combinatorics"
+        ],
+        "url": "https://codeforces.com/problemset/problem/584/B"
+      },
+      {
+        "slot": 5,
+        "id": "618C",
+        "name": "Constellation",
+        "rating": 1600,
+        "tags": [
+          "geometry",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/618/C"
+      },
+      {
+        "slot": 6,
+        "id": "1635D",
+        "name": "Infinite Set",
+        "rating": 1800,
+        "tags": [
+          "bitmasks",
+          "dp",
+          "math",
+          "matrices",
+          "number theory",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1635/D"
+      }
+    ]
   }
 ]
