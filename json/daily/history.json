@@ -3023,5 +3023,83 @@
         "url": "https://codeforces.com/problemset/problem/1635/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1234A",
+        "name": "Equalize Prices Again",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1234/A"
+      },
+      {
+        "slot": 2,
+        "id": "2069B",
+        "name": "Set of Strangers",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "matrices"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2069/B"
+      },
+      {
+        "slot": 3,
+        "id": "2009D",
+        "name": "Satyam and Counting",
+        "rating": 1400,
+        "tags": [
+          "geometry",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2009/D"
+      },
+      {
+        "slot": 4,
+        "id": "2008E",
+        "name": "Alternating String",
+        "rating": 1500,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dp",
+          "greedy",
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2008/E"
+      },
+      {
+        "slot": 5,
+        "id": "2039C2",
+        "name": "Shohag Loves XOR (Hard Version)",
+        "rating": 1800,
+        "tags": [
+          "bitmasks",
+          "brute force",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2039/C2"
+      },
+      {
+        "slot": 6,
+        "id": "463D",
+        "name": "Gargari and Permutations",
+        "rating": 1900,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/463/D"
+      }
+    ]
   }
 ]
