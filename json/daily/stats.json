@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:59:19.720Z",
+  "updatedAt": "2026-12-18T18:33:48.284Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -602,6 +602,9 @@
         ],
         "2026-12-17": [
           "1528A"
+        ],
+        "2026-12-18": [
+          "2103B"
         ]
       },
       "lateSolves": {
@@ -632,21 +635,21 @@
           "120F"
         ]
       },
-      "totalSolved": 94,
-      "currentStreak": 30,
-      "longestStreak": 30,
+      "totalSolved": 95,
+      "currentStreak": 31,
+      "longestStreak": 31,
       "solvedToday": 0,
       "solvedBySlot": [
         17,
-        17,
+        18,
         14,
         15,
         17,
         14
       ],
-      "lastSolvedDate": "2026-12-17",
-      "points": 128500,
-      "lastCompletedAt": "2026-12-17T08:20:33.000Z",
+      "lastSolvedDate": "2026-12-18",
+      "points": 129600,
+      "lastCompletedAt": "2026-12-18T18:27:31.000Z",
       "todayCompletedAt": null
     },
     "kamathvivek91": {
@@ -1425,7 +1428,7 @@
       "totalSolved": 19,
       "currentStreak": 1,
       "longestStreak": 6,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         2,
         4,
@@ -1437,7 +1440,7 @@
       "lastSolvedDate": "2026-12-18",
       "points": 25300,
       "lastCompletedAt": "2026-12-18T12:34:44.000Z",
-      "todayCompletedAt": "2026-12-18T12:34:44.000Z"
+      "todayCompletedAt": null
     },
     "pandeypranshu201": {
       "name": "Pranshu Pandey",
@@ -1789,7 +1792,7 @@
         ]
       },
       "totalSolved": 11,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
@@ -2251,6 +2254,9 @@
         ],
         "2026-12-17": [
           "255B"
+        ],
+        "2026-12-18": [
+          "2103B"
         ]
       },
       "lateSolves": {
@@ -2258,21 +2264,21 @@
           "352B"
         ]
       },
-      "totalSolved": 14,
-      "currentStreak": 1,
+      "totalSolved": 15,
+      "currentStreak": 2,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
         3,
-        7,
+        8,
         4,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-17",
-      "points": 15400,
-      "lastCompletedAt": "2026-12-17T15:50:29.000Z",
+      "lastSolvedDate": "2026-12-18",
+      "points": 16500,
+      "lastCompletedAt": "2026-12-18T17:46:37.000Z",
       "todayCompletedAt": null
     },
     "sejawtp": {
