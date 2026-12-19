@@ -3101,5 +3101,77 @@
         "url": "https://codeforces.com/problemset/problem/463/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2202A",
+        "name": "Parkour Design",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2202/A"
+      },
+      {
+        "slot": 2,
+        "id": "1213C",
+        "name": "Book Reading",
+        "rating": 1200,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1213/C"
+      },
+      {
+        "slot": 3,
+        "id": "1914E1",
+        "name": "Game with Marbles (Easy Version)",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "games",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1914/E1"
+      },
+      {
+        "slot": 4,
+        "id": "906A",
+        "name": "Shockers",
+        "rating": 1600,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/906/A"
+      },
+      {
+        "slot": 5,
+        "id": "174C",
+        "name": "Range Increments",
+        "rating": 1800,
+        "tags": [
+          "data structures",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/174/C"
+      },
+      {
+        "slot": 6,
+        "id": "843B",
+        "name": "Interactive LowerBound",
+        "rating": 2000,
+        "tags": [
+          "brute force",
+          "interactive",
+          "probabilities"
+        ],
+        "url": "https://codeforces.com/problemset/problem/843/B"
+      }
+    ]
   }
 ]
