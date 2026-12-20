@@ -3173,5 +3173,75 @@
         "url": "https://codeforces.com/problemset/problem/843/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1482A",
+        "name": "Prison Break",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1482/A"
+      },
+      {
+        "slot": 2,
+        "id": "2241C",
+        "name": "RemovevomeR",
+        "rating": 1000,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2241/C"
+      },
+      {
+        "slot": 3,
+        "id": "2249A",
+        "name": "Rank Subsequence",
+        "rating": 1300,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2249/A"
+      },
+      {
+        "slot": 4,
+        "id": "335A",
+        "name": "Banana",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/335/A"
+      },
+      {
+        "slot": 5,
+        "id": "616C",
+        "name": "The Labyrinth",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar"
+        ],
+        "url": "https://codeforces.com/problemset/problem/616/C"
+      },
+      {
+        "slot": 6,
+        "id": "1881G",
+        "name": "Anya and the Mysterious String",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "data structures"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1881/G"
+      }
+    ]
   }
 ]
