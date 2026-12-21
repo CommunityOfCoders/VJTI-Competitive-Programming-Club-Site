@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:33:28.280Z",
+  "updatedAt": "2026-12-21T18:33:29.058Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -611,6 +611,9 @@
         ],
         "2026-12-20": [
           "1213C"
+        ],
+        "2026-12-21": [
+          "1881G"
         ]
       },
       "lateSolves": {
@@ -641,9 +644,9 @@
           "120F"
         ]
       },
-      "totalSolved": 97,
-      "currentStreak": 33,
-      "longestStreak": 33,
+      "totalSolved": 98,
+      "currentStreak": 34,
+      "longestStreak": 34,
       "solvedToday": 0,
       "solvedBySlot": [
         17,
@@ -651,11 +654,11 @@
         14,
         15,
         18,
-        14
+        15
       ],
-      "lastSolvedDate": "2026-12-20",
-      "points": 132600,
-      "lastCompletedAt": "2026-12-20T06:02:33.000Z",
+      "lastSolvedDate": "2026-12-21",
+      "points": 134600,
+      "lastCompletedAt": "2026-12-21T16:57:33.000Z",
       "todayCompletedAt": null
     },
     "kamathvivek91": {
@@ -1366,24 +1369,27 @@
       "solves": {
         "2026-12-20": [
           "2202A"
+        ],
+        "2026-12-21": [
+          "1482A"
         ]
       },
       "lateSolves": {},
-      "totalSolved": 1,
-      "currentStreak": 1,
-      "longestStreak": 1,
+      "totalSolved": 2,
+      "currentStreak": 2,
+      "longestStreak": 2,
       "solvedToday": 0,
       "solvedBySlot": [
-        1,
+        2,
         0,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-20",
-      "points": 800,
-      "lastCompletedAt": "2026-12-20T17:27:52.000Z",
+      "lastSolvedDate": "2026-12-21",
+      "points": 1600,
+      "lastCompletedAt": "2026-12-21T16:19:08.000Z",
       "todayCompletedAt": null
     },
     "aditya_pore07": {
@@ -1453,7 +1459,7 @@
       "totalSolved": 24,
       "currentStreak": 4,
       "longestStreak": 6,
-      "solvedToday": 3,
+      "solvedToday": 0,
       "solvedBySlot": [
         3,
         5,
@@ -1465,7 +1471,7 @@
       "lastSolvedDate": "2026-12-21",
       "points": 31400,
       "lastCompletedAt": "2026-12-21T09:12:44.000Z",
-      "todayCompletedAt": "2026-12-21T09:12:44.000Z"
+      "todayCompletedAt": null
     },
     "pandeypranshu201": {
       "name": "Pranshu Pandey",
@@ -1487,7 +1493,7 @@
         ]
       },
       "totalSolved": 3,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
@@ -2127,6 +2133,9 @@
         ],
         "2026-12-19": [
           "1234A"
+        ],
+        "2026-12-21": [
+          "1482A"
         ]
       },
       "lateSolves": {
@@ -2140,21 +2149,21 @@
           "706B"
         ]
       },
-      "totalSolved": 16,
-      "currentStreak": 0,
+      "totalSolved": 17,
+      "currentStreak": 1,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
-        10,
+        11,
         4,
         1,
         1,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-19",
-      "points": 15500,
-      "lastCompletedAt": "2026-12-19T12:31:48.000Z",
+      "lastSolvedDate": "2026-12-21",
+      "points": 16300,
+      "lastCompletedAt": "2026-12-21T15:49:22.000Z",
       "todayCompletedAt": null
     },
     "hitika_nathani": {
@@ -2305,7 +2314,7 @@
         ]
       },
       "totalSolved": 16,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
