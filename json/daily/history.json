@@ -3243,5 +3243,83 @@
         "url": "https://codeforces.com/problemset/problem/1881/G"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1732B",
+        "name": "Ugu",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "dp",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1732/B"
+      },
+      {
+        "slot": 2,
+        "id": "1574B",
+        "name": "Combinatorics Homework",
+        "rating": 1100,
+        "tags": [
+          "combinatorics",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1574/B"
+      },
+      {
+        "slot": 3,
+        "id": "1064B",
+        "name": "Equations of Mathematical Magic",
+        "rating": 1200,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1064/B"
+      },
+      {
+        "slot": 4,
+        "id": "107B",
+        "name": "Basketball Team",
+        "rating": 1600,
+        "tags": [
+          "combinatorics",
+          "dp",
+          "math",
+          "probabilities"
+        ],
+        "url": "https://codeforces.com/problemset/problem/107/B"
+      },
+      {
+        "slot": 5,
+        "id": "85B",
+        "name": "Embassy Queue",
+        "rating": 1800,
+        "tags": [
+          "data structures",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/85/B"
+      },
+      {
+        "slot": 6,
+        "id": "1494C",
+        "name": "1D Sokoban",
+        "rating": 1900,
+        "tags": [
+          "binary search",
+          "dp",
+          "greedy",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1494/C"
+      }
+    ]
   }
 ]
