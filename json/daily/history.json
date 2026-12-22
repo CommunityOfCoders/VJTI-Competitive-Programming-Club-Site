@@ -3321,5 +3321,79 @@
         "url": "https://codeforces.com/problemset/problem/1494/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1555A",
+        "name": "PizzaForces",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1555/A"
+      },
+      {
+        "slot": 2,
+        "id": "1020B",
+        "name": "Badge",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "dfs and similar",
+          "graphs"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1020/B"
+      },
+      {
+        "slot": 3,
+        "id": "1793C",
+        "name": "Dora and Search",
+        "rating": 1200,
+        "tags": [
+          "constructive algorithms",
+          "data structures",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1793/C"
+      },
+      {
+        "slot": 4,
+        "id": "1025B",
+        "name": "Weakened Common Divisor",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "greedy",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1025/B"
+      },
+      {
+        "slot": 5,
+        "id": "1674F",
+        "name": "Desktop Rearrangement",
+        "rating": 1800,
+        "tags": [
+          "data structures",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1674/F"
+      },
+      {
+        "slot": 6,
+        "id": "301A",
+        "name": "Yaroslav and Sequence",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms"
+        ],
+        "url": "https://codeforces.com/problemset/problem/301/A"
+      }
+    ]
   }
 ]
