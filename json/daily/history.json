@@ -3467,5 +3467,84 @@
         "url": "https://codeforces.com/problemset/problem/49/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1271A",
+        "name": "Suits",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1271/A"
+      },
+      {
+        "slot": 2,
+        "id": "2145B",
+        "name": "Deck of Cards",
+        "rating": 1000,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2145/B"
+      },
+      {
+        "slot": 3,
+        "id": "2086C",
+        "name": "Disappearing Permutation",
+        "rating": 1300,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "dsu",
+          "graphs",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2086/C"
+      },
+      {
+        "slot": 4,
+        "id": "1350B",
+        "name": "Orac and Models",
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1350/B"
+      },
+      {
+        "slot": 5,
+        "id": "788A",
+        "name": "Functions again",
+        "rating": 1600,
+        "tags": [
+          "dp",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/788/A"
+      },
+      {
+        "slot": 6,
+        "id": "1709C",
+        "name": "Recover an RBS",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1709/C"
+      }
+    ]
   }
 ]
