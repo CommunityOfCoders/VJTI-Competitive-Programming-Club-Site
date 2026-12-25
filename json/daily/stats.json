@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:33:25.329Z",
+  "updatedAt": "2026-12-25T12:33:39.786Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -1269,7 +1269,11 @@
           "1234A"
         ]
       },
-      "lateSolves": {},
+      "lateSolves": {
+        "2026-11-16": [
+          "363B"
+        ]
+      },
       "totalSolved": 1,
       "currentStreak": 0,
       "longestStreak": 1,
