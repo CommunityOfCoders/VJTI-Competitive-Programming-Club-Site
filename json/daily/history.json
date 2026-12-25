@@ -3546,5 +3546,85 @@
         "url": "https://codeforces.com/problemset/problem/1709/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "998A",
+        "name": "Balloons",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/998/A"
+      },
+      {
+        "slot": 2,
+        "id": "2126D",
+        "name": "This Is the Last Time",
+        "rating": 1200,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2126/D"
+      },
+      {
+        "slot": 3,
+        "id": "2129A",
+        "name": "Double Perspective",
+        "rating": 1300,
+        "tags": [
+          "constructive algorithms",
+          "dp",
+          "dsu",
+          "graphs",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2129/A"
+      },
+      {
+        "slot": 4,
+        "id": "701C",
+        "name": "They Are Everywhere",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "strings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/701/C"
+      },
+      {
+        "slot": 5,
+        "id": "1335E2",
+        "name": "Three Blocks Palindrome (hard version)",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dp",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1335/E2"
+      },
+      {
+        "slot": 6,
+        "id": "526C",
+        "name": "Om Nom and Candies",
+        "rating": 2000,
+        "tags": [
+          "brute force",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/526/C"
+      }
+    ]
   }
 ]
