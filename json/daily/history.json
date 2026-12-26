@@ -3626,5 +3626,79 @@
         "url": "https://codeforces.com/problemset/problem/526/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2280B",
+        "name": "Secret String Patterns",
+        "rating": 1000,
+        "tags": [
+          "interactive"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2280/B"
+      },
+      {
+        "slot": 2,
+        "id": "2284B",
+        "name": "Introduction to the Niche Internet",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2284/B"
+      },
+      {
+        "slot": 3,
+        "id": "1805C",
+        "name": "Place for a Selfie",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "data structures",
+          "geometry",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1805/C"
+      },
+      {
+        "slot": 4,
+        "id": "924B",
+        "name": "Three-level Laser",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "greedy",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/924/B"
+      },
+      {
+        "slot": 5,
+        "id": "113A",
+        "name": "Grammar Lessons",
+        "rating": 1600,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/113/A"
+      },
+      {
+        "slot": 6,
+        "id": "549D",
+        "name": "Haar Features",
+        "rating": 1900,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/549/D"
+      }
+    ]
   }
 ]
