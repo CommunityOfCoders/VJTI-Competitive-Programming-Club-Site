@@ -1,11 +1,15 @@
 {
-  "updatedAt": "2026-12-27T15:33:33.916Z",
+  "updatedAt": "2026-12-27T18:33:23.638Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
       "cfHandle": "hewhocodes",
       "solves": {},
-      "lateSolves": {},
+      "lateSolves": {
+        "2026-11-28": [
+          "993A"
+        ]
+      },
       "totalSolved": 0,
       "currentStreak": 0,
       "longestStreak": 0,
@@ -2189,7 +2193,7 @@
       "totalSolved": 18,
       "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 1,
+      "solvedToday": 0,
       "solvedBySlot": [
         12,
         4,
@@ -2201,7 +2205,7 @@
       "lastSolvedDate": "2026-12-27",
       "points": 17300,
       "lastCompletedAt": "2026-12-27T12:58:16.000Z",
-      "todayCompletedAt": "2026-12-27T12:58:16.000Z"
+      "todayCompletedAt": null
     },
     "hitika_nathani": {
       "name": "Hitika Nathani",
@@ -2361,7 +2365,7 @@
         ]
       },
       "totalSolved": 19,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
