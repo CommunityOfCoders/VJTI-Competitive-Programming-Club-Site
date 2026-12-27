@@ -3700,5 +3700,75 @@
         "url": "https://codeforces.com/problemset/problem/549/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1411A",
+        "name": "In-game Chat",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1411/A"
+      },
+      {
+        "slot": 2,
+        "id": "272A",
+        "name": "Dima and Friends",
+        "rating": 1000,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/272/A"
+      },
+      {
+        "slot": 3,
+        "id": "1190A",
+        "name": "Tokitsukaze and Discard Items",
+        "rating": 1400,
+        "tags": [
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1190/A"
+      },
+      {
+        "slot": 4,
+        "id": "1059C",
+        "name": "Sequence Transformation",
+        "rating": 1600,
+        "tags": [
+          "constructive algorithms",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1059/C"
+      },
+      {
+        "slot": 5,
+        "id": "2061C",
+        "name": "Kevin and Puzzle",
+        "rating": 1600,
+        "tags": [
+          "2-sat",
+          "combinatorics",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2061/C"
+      },
+      {
+        "slot": 6,
+        "id": "93B",
+        "name": "End of Exams",
+        "rating": 1900,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/93/B"
+      }
+    ]
   }
 ]
