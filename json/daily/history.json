@@ -3770,5 +3770,78 @@
         "url": "https://codeforces.com/problemset/problem/93/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1703B",
+        "name": "ICPC Balloons",
+        "rating": 800,
+        "tags": [
+          "data structures",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1703/B"
+      },
+      {
+        "slot": 2,
+        "id": "1613C",
+        "name": "Poisoned Dagger",
+        "rating": 1200,
+        "tags": [
+          "binary search"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1613/C"
+      },
+      {
+        "slot": 3,
+        "id": "1878E",
+        "name": "Iva & Pav",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "bitmasks",
+          "data structures",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1878/E"
+      },
+      {
+        "slot": 4,
+        "id": "1201B",
+        "name": "Zero Array",
+        "rating": 1500,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1201/B"
+      },
+      {
+        "slot": 5,
+        "id": "1349A",
+        "name": "Orac and LCM",
+        "rating": 1600,
+        "tags": [
+          "data structures",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1349/A"
+      },
+      {
+        "slot": 6,
+        "id": "296B",
+        "name": "Yaroslav and Two Strings",
+        "rating": 2000,
+        "tags": [
+          "combinatorics",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/296/B"
+      }
+    ]
   }
 ]
