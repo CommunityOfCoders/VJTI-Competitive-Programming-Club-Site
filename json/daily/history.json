@@ -3843,5 +3843,81 @@
         "url": "https://codeforces.com/problemset/problem/296/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2180A",
+        "name": "Carnival Wheel",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2180/A"
+      },
+      {
+        "slot": 2,
+        "id": "1987B",
+        "name": "K-Sort",
+        "rating": 1000,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1987/B"
+      },
+      {
+        "slot": 3,
+        "id": "83A",
+        "name": "Magical Array",
+        "rating": 1300,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/83/A"
+      },
+      {
+        "slot": 4,
+        "id": "2137E",
+        "name": "Mexification",
+        "rating": 1500,
+        "tags": [
+          "brute force",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2137/E"
+      },
+      {
+        "slot": 5,
+        "id": "1361A",
+        "name": "Johnny and Contribution",
+        "rating": 1700,
+        "tags": [
+          "constructive algorithms",
+          "graphs",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1361/A"
+      },
+      {
+        "slot": 6,
+        "id": "780D",
+        "name": "Innokenty and a Football League",
+        "rating": 1900,
+        "tags": [
+          "2-sat",
+          "graphs",
+          "greedy",
+          "implementation",
+          "shortest paths",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/780/D"
+      }
+    ]
   }
 ]
