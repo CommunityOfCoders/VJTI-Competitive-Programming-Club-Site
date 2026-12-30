@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:33:27.813Z",
+  "updatedAt": "2026-12-30T18:33:26.594Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -1489,6 +1489,9 @@
       "lateSolves": {
         "2026-11-21": [
           "703B"
+        ],
+        "2026-12-29": [
+          "1878E"
         ]
       },
       "totalSolved": 24,
@@ -2204,7 +2207,7 @@
         ]
       },
       "totalSolved": 20,
-      "currentStreak": 3,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
@@ -2384,7 +2387,7 @@
         ]
       },
       "totalSolved": 20,
-      "currentStreak": 1,
+      "currentStreak": 0,
       "longestStreak": 3,
       "solvedToday": 0,
       "solvedBySlot": [
