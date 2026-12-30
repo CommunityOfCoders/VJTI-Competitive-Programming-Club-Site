@@ -3919,5 +3919,81 @@
         "url": "https://codeforces.com/problemset/problem/780/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "520A",
+        "name": "Pangram",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/520/A"
+      },
+      {
+        "slot": 2,
+        "id": "574A",
+        "name": "Bear and Elections",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/574/A"
+      },
+      {
+        "slot": 3,
+        "id": "1451C",
+        "name": "String Equality",
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "greedy",
+          "hashing",
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1451/C"
+      },
+      {
+        "slot": 4,
+        "id": "1033C",
+        "name": "Permutation Game",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "dp",
+          "games"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1033/C"
+      },
+      {
+        "slot": 5,
+        "id": "76E",
+        "name": "Points",
+        "rating": 1700,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/76/E"
+      },
+      {
+        "slot": 6,
+        "id": "550D",
+        "name": "Regular Bridge",
+        "rating": 1900,
+        "tags": [
+          "constructive algorithms",
+          "graphs",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/550/D"
+      }
+    ]
   }
 ]
