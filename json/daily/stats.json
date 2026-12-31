@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:33:24.684Z",
+  "updatedAt": "2026-12-31T18:33:27.555Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -1863,6 +1863,10 @@
         ],
         "2026-12-17": [
           "255B"
+        ],
+        "2026-12-31": [
+          "520A",
+          "574A"
         ]
       },
       "lateSolves": {
@@ -1873,21 +1877,21 @@
           "2048A"
         ]
       },
-      "totalSolved": 11,
-      "currentStreak": 0,
+      "totalSolved": 13,
+      "currentStreak": 1,
       "longestStreak": 1,
       "solvedToday": 0,
       "solvedBySlot": [
-        4,
         5,
+        6,
         2,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-17",
-      "points": 11400,
-      "lastCompletedAt": "2026-12-17T15:28:06.000Z",
+      "lastSolvedDate": "2026-12-31",
+      "points": 13400,
+      "lastCompletedAt": "2026-12-31T17:53:48.000Z",
       "todayCompletedAt": null
     },
     "paramgosar13": {
@@ -2397,7 +2401,7 @@
       "totalSolved": 23,
       "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 3,
+      "solvedToday": 0,
       "solvedBySlot": [
         7,
         11,
@@ -2409,7 +2413,7 @@
       "lastSolvedDate": "2026-12-31",
       "points": 24900,
       "lastCompletedAt": "2026-12-30T21:12:35.000Z",
-      "todayCompletedAt": "2026-12-30T21:12:35.000Z"
+      "todayCompletedAt": null
     },
     "sejawtp": {
       "name": "Sejal Jawale",
