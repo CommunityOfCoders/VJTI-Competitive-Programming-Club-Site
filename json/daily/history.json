@@ -3995,5 +3995,83 @@
         "url": "https://codeforces.com/problemset/problem/550/D"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1725B",
+        "name": "Basketball Together",
+        "rating": 1000,
+        "tags": [
+          "binary search",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1725/B"
+      },
+      {
+        "slot": 2,
+        "id": "2170B",
+        "name": "Addition on a Segment",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2170/B"
+      },
+      {
+        "slot": 3,
+        "id": "2056B",
+        "name": "Find the Permutation",
+        "rating": 1300,
+        "tags": [
+          "brute force",
+          "dfs and similar",
+          "graphs",
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2056/B"
+      },
+      {
+        "slot": 4,
+        "id": "1106D",
+        "name": "Lunar New Year and a Wander",
+        "rating": 1500,
+        "tags": [
+          "data structures",
+          "dfs and similar",
+          "graphs",
+          "greedy",
+          "shortest paths"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1106/D"
+      },
+      {
+        "slot": 5,
+        "id": "300C",
+        "name": "Beautiful Numbers",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "combinatorics"
+        ],
+        "url": "https://codeforces.com/problemset/problem/300/C"
+      },
+      {
+        "slot": 6,
+        "id": "509E",
+        "name": "Pretty Song",
+        "rating": 2000,
+        "tags": [
+          "math",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/509/E"
+      }
+    ]
   }
 ]
