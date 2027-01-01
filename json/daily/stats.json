@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:33:20.293Z",
+  "updatedAt": "2027-01-01T17:44:31.023Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -1785,7 +1785,11 @@
     "shauryas2107": {
       "name": "Shaurya Shah",
       "cfHandle": "shaurya_2107",
-      "solves": {},
+      "solves": {
+        "2027-01-01": [
+          "1725B"
+        ]
+      },
       "lateSolves": {
         "2026-12-14": [
           "1873D"
@@ -1794,22 +1798,22 @@
           "1999B"
         ]
       },
-      "totalSolved": 0,
-      "currentStreak": 0,
-      "longestStreak": 0,
-      "solvedToday": 0,
+      "totalSolved": 1,
+      "currentStreak": 1,
+      "longestStreak": 1,
+      "solvedToday": 1,
       "solvedBySlot": [
-        0,
+        1,
         0,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": null,
-      "points": 0,
-      "lastCompletedAt": null,
-      "todayCompletedAt": null
+      "lastSolvedDate": "2027-01-01",
+      "points": 1000,
+      "lastCompletedAt": "2027-01-01T15:40:05.000Z",
+      "todayCompletedAt": "2027-01-01T15:40:05.000Z"
     },
     "takmanisha67": {
       "name": "Manisha Tak",
