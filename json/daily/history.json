@@ -4073,5 +4073,83 @@
         "url": "https://codeforces.com/problemset/problem/509/E"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "653A",
+        "name": "Bear and Three Balls",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/653/A"
+      },
+      {
+        "slot": 2,
+        "id": "136B",
+        "name": "Ternary Logic",
+        "rating": 1100,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/136/B"
+      },
+      {
+        "slot": 3,
+        "id": "1619C",
+        "name": "Wrong Addition",
+        "rating": 1200,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1619/C"
+      },
+      {
+        "slot": 4,
+        "id": "2048D",
+        "name": "Kevin and Competition Memories",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "brute force",
+          "data structures",
+          "greedy",
+          "sortings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2048/D"
+      },
+      {
+        "slot": 5,
+        "id": "1284C",
+        "name": "New Year and Permutation",
+        "rating": 1600,
+        "tags": [
+          "combinatorics",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1284/C"
+      },
+      {
+        "slot": 6,
+        "id": "558C",
+        "name": "Amr and Chemistry",
+        "rating": 1900,
+        "tags": [
+          "brute force",
+          "graphs",
+          "greedy",
+          "math",
+          "shortest paths"
+        ],
+        "url": "https://codeforces.com/problemset/problem/558/C"
+      }
+    ]
   }
 ]
