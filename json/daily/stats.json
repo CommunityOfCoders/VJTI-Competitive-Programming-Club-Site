@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:33:32.678Z",
+  "updatedAt": "2027-01-02T09:33:34.342Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -1410,25 +1410,29 @@
         ],
         "2027-01-01": [
           "2170B"
+        ],
+        "2027-01-02": [
+          "653A",
+          "136B"
         ]
       },
       "lateSolves": {},
-      "totalSolved": 9,
-      "currentStreak": 1,
+      "totalSolved": 11,
+      "currentStreak": 2,
       "longestStreak": 3,
-      "solvedToday": 0,
+      "solvedToday": 2,
       "solvedBySlot": [
+        6,
         5,
-        4,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2027-01-01",
-      "points": 8500,
-      "lastCompletedAt": "2027-01-01T17:53:52.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2027-01-02",
+      "points": 10500,
+      "lastCompletedAt": "2027-01-02T08:23:13.000Z",
+      "todayCompletedAt": "2027-01-02T08:23:13.000Z"
     },
     "aditya_pore07": {
       "name": "Aditya Pore",
@@ -2019,25 +2023,28 @@
         ],
         "2026-12-04": [
           "412A"
+        ],
+        "2027-01-02": [
+          "653A"
         ]
       },
       "lateSolves": {},
-      "totalSolved": 7,
-      "currentStreak": 0,
+      "totalSolved": 8,
+      "currentStreak": 1,
       "longestStreak": 3,
-      "solvedToday": 0,
+      "solvedToday": 1,
       "solvedBySlot": [
-        5,
+        6,
         2,
         0,
         0,
         0,
         0
       ],
-      "lastSolvedDate": "2026-12-04",
-      "points": 6300,
-      "lastCompletedAt": "2026-12-04T07:12:30.000Z",
-      "todayCompletedAt": null
+      "lastSolvedDate": "2027-01-02",
+      "points": 7200,
+      "lastCompletedAt": "2027-01-02T06:50:53.000Z",
+      "todayCompletedAt": "2027-01-02T06:50:53.000Z"
     },
     "rahulsoundatti": {
       "name": "Rahul Soundatti",
